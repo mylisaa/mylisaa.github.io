@@ -163,3 +163,6 @@ body:not(.lang-ar) h1,body:not(.lang-ar) h2,body:not(.lang-ar) h3{letter-spacing
 @media (max-width:1100px){.menu a{padding:8px 9px;font-size:.95rem}}
 @media (max-width:600px){.langs a{padding:3px 7px;font-size:.78rem}.brand{font-size:1.1rem}.brand img{width:36px;height:36px}}
 body:not(.lang-ar) .hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem)}
+.ing{border:1px dashed var(--pink2);border-radius:16px;padding:12px 18px;margin-top:10px;font-size:.93rem;color:var(--muted)}
+.ing b{color:var(--plum)}
+.product img,.prow img{background:#fbeef0}
