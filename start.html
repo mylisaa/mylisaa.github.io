@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ماي ليزا بكبسة | My Lisaa</title>
+<meta name="description" content="دليل منتجات ماي ليزا للموبايل بكبسات: تعريف بالشركة، وصفحة لكل منتج (قهوة، كبسولة، أكتيف، بلس، ديتوكس، شاي) فيها شو هو وشو فيه وكيف بينستعمل ولمين مش مناسب، وأزرار للمنتجات التانية ولطريقة الطلب. صفحة عربية بألوان بنفسجي غامق وزهري.">
+<link rel="icon" href="img/logo.jpg"><meta property="og:title" content="ماي ليزا بكبسة"><meta property="og:description" content="تعرّفي على ماي ليزا ومنتجاتها بكبسات، بلا ما تكتبي ولا كلمة."><meta property="og:image" content="https://mylisaa.github.io/img/hero-v4.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6f1,#1a0f17);--card:light-dark(#ffffff,#2a1a25);--ink:light-dark(#2b1624,#f6e9ee);--soft:light-dark(#76606c,#c7b2bc);--line:light-dark(#ecdde2,#43303c);--plum:#2b1624;--pink:#d64562;--blush:light-dark(#fae8ec,#3a2230)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Cairo,"Noto Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+main{max-width:560px;margin:0 auto;padding:0 16px 40px}
+header.top{background:var(--plum);color:#fff;padding:28px 20px 30px;border-radius:0 0 34px 34px;margin:0 -16px 20px;text-align:center}
+.brand{font-weight:600;color:#f0c4ce;letter-spacing:.02em;font-family:Cairo,sans-serif}
+h1{font-size:40px;line-height:1.1;margin:6px 0 8px;font-weight:800}
+h2{font-size:28px;line-height:1.15;margin:0 0 6px;font-weight:800}
+h3{font-size:18px;margin:18px 0 6px;color:var(--pink)}
+p{margin:0 0 10px}.lead{color:#f6dbe2;margin:0}
+.view{display:none}.view.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px;margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.facts div{background:var(--blush);border-radius:16px;padding:10px 8px;text-align:center;font-size:14px;line-height:1.35}
+.facts b{display:block;font-size:20px;color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+a.prod{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 8px;text-decoration:none;color:var(--ink);font-weight:600;min-height:44px;text-align:center}
+a.prod img{width:96px;height:96px;border-radius:18px;object-fit:cover}
+a.prod span{font-size:13px;color:var(--soft);font-weight:400}
+a.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:26px;background:var(--pink);color:#fff;text-decoration:none;font-weight:800;font-size:18px;margin:10px 0;padding:8px 18px;text-align:center}
+a.btn.alt{background:var(--plum)}a.btn.line{background:transparent;color:var(--ink);border:2px solid var(--line)}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.hero{display:flex;gap:14px;align-items:center}.hero img{width:120px;height:120px;border-radius:20px;object-fit:cover;flex:none}
+ul.steps{list-style:none;padding:0;margin:0}ul.steps li{display:flex;gap:10px;margin:8px 0}
+ul.steps li i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--blush);color:var(--pink);font-style:normal;font-weight:800;display:grid;place-items:center;font-size:14px}
+.note{font-size:14px;color:var(--soft);line-height:1.6}
+.others{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scroll-snap-type:x mandatory}
+.others a{flex:none;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px 16px;text-decoration:none;color:var(--ink);font-weight:600;min-height:44px;display:flex;align-items:center;gap:6px}
+.others a img{width:34px;height:34px;border-radius:8px;object-fit:cover}
+footer{text-align:center;font-size:13px;color:var(--soft);margin-top:20px}
+@media (prefers-reduced-motion:no-preference){.view.on{animation:in .25s ease}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<main id="app">
+<header class="top">
+  <div class="brand"><img src="img/logo.jpg" alt="" style="width:46px;height:46px;border-radius:50%;vertical-align:middle;margin-inline-end:8px">My Lisaa</div>
+  <h1 id="ttl">ماي ليزا بكبسة</h1>
+  <p class="lead" id="sub">كل شي بدك تعرفيه عن منتجاتنا، بلا ما تكتبي ولا كلمة</p>
+</header>
+<div id="views"></div>
+<footer>المنتجات مكملات غذائية وليست دواء، ولا تغني عن أكل متوازن وحركة. للبالغات (18+)، ومش للحوامل والمرضعات. إذا عندك حالة صحية أو بتاخدي أدوية، اسألي دكتورك قبل الاستعمال.<br>@my.lisaa.eu</footer>
+</main>
+<script>
+{
+const P=[
+ {id:"coffee",name:"قهوة ماي ليزا Fit",short:"قهوة مع خلطة أعشاب",col:"#8a5a3c",box:"30 ظرف",inside:"12 مكوّن مع القهوة",what:"قهوة مخلوطة مع خلطة أعشاب، بتنشرب متل فنجان قهوتك.",use:["بالأسبوع الأول: ظرف كل يومين، الصبح على معدة فاضية","بعدها: ظرف كل يوم","فنجانك جنب فطور فيه بروتين وخضرا"]},
+ {id:"kapsul",name:"كبسولة ماي ليزا",short:"التركيبة الجديدة، العلبة الزرقا",col:"#2f6fb5",box:"علبة زرقا",inside:"22 عشبة ومكوّن",what:"كبسولة أعشاب بالتركيبة الأحدث، بالعلبة الزرقا.",use:["بالأسبوع الأول: كبسولة كل يومين، الصبح على معدة فاضية مع كاستين مي","بعدها: كبسولة كل يوم","انتظري شوي قبل الفطور"]},
+ {id:"active",name:"ماي ليزا أكتيف",short:"التركيبة القديمة، رجعت بطلبكن",col:"#4e805c",box:"كبسولات",inside:"خلطة أعشاب",what:"التركيبة القديمة يلي رجّعتها الشركة لأنو الزبونات طلبوها.",use:["نفس طريقة الكبسولة: كل يومين بالأسبوع الأول، بعدها كل يوم","الصبح على معدة فاضية مع كاستين مي"]},
+ {id:"plus",name:"كبسولة بلس",short:"بتنضاف لباقي المنتجات",col:"#d64562",box:"15 كبسولة",inside:"بتكفي حوالي شهر",what:"كبسولة بتنضاف جنب باقي منتجات البرنامج.",use:["كبسولة كل يومين، دايماً","جنب المنتج التاني يلي عم تستعمليه"]},
+ {id:"detox",name:"ديتوكس ماي ليزا",short:"بودرة أعشاب، توت بري أو ليمون",col:"#e3a33b",box:"30 ظرف",inside:"15 عشبة مع النكهة",what:"بودرة أعشاب بتنحل بالمي، بطعم التوت البري أو الليمون.",use:["متل الكبسولات: كل يومين بالأسبوع الأول، بعدها كل يوم","ظرف بكاسة مي على معدة فاضية","في زبونات بيشربوه العصر، والكبسولة الصبح"]},
+ {id:"tea",name:"شاي ماي ليزا",short:"شاي أعشاب بطعم الكركديه",col:"#a33c5a",box:"30 كيس",inside:"12 مكوّن",what:"شاي أعشاب بأكياس، بطعم الكركديه.",use:["كيس بكاسة مي سخنة","خليه 5 دقايق","اشربيه على معدة فاضية"]}
+];
+const IMG={coffee:"coffee-v4.jpg",kapsul:"kapsul-v4.jpg",active:"active-v4.jpg",plus:"plus-v4.jpg",detox:"detox-berry-v4.jpg",tea:"tea-herbal-v4.jpg"};
+const pic=(id,alt)=>`<img src="img/${IMG[id]}" alt="${alt||""}" loading="lazy">`;
+const ORDER="contact.html", IG="https://ig.me/m/my.lisaa.eu";
+const others=(id)=>`<h3>منتجات تانية</h3><nav class="others">${P.filter(p=>p.id!==id).map(p=>`<a href="#${p.id}">${pic(p.id)}${p.name}</a>`).join("")}</nav>`;
+const V={};
+const R=[["coffee","بشرب قهوة الصبح","☕"],["tea","بحب كاسة شاي","🍵"],["kapsul","بدي حبة وخلص","💊"],["detox","بحب أشرب شي بالمي","🍋"]];
+V.start=`<section class="card"><h2>مين نحنا؟</h2><p>نحنا ممثل معتمد لشركة ماي ليزا، ومنبيع منتجاتها الأصلية للعرب بأوروبا وتركيا والدول العربية. منشحن لأوروبا بـ2 لـ4 أيام عمل.</p><p>ونفس الوقت منعمل «دايتي معكن»: يوم أكل شامي جديد كل مسا عالريلز، ببلاش.</p><div class="facts"><div><b>6</b>منتجات</div><div><b>2–4</b>أيام شحن لأوروبا</div><div><b>18+</b>للبالغات</div></div></section>
+<h3>شو بيناسب روتينك؟</h3><div class="grid">${R.map(([id,t,e])=>{const p=P.find(x=>x.id===id);return `<a class="prod" href="#${id}">${pic(id,p.name)}${t}<span>${p.name}</span></a>`}).join("")}</div>
+<a class="btn alt" href="#order">مش عارفة، ساعدوني أختار</a>
+<details class="card" style="margin-top:14px"><summary style="cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center">كل المنتجات (6)</summary><nav class="others">${P.map(p=>`<a href="#${p.id}">${pic(p.id)}${p.name}</a>`).join("")}</nav></details>
+<a class="btn" href="#order">كيف بطلب؟</a>`;
+for(const p of P){V[p.id]=`<section class="card"><div class="hero">${pic(p.id,p.name)}<div><h2>${p.name}</h2><p class="note">${p.short}</p></div></div><p>${p.what}</p><div class="facts"><div><b>📦</b>${p.box}</div><div><b>🌿</b>${p.inside}</div><div><b>✋</b>مكمّل غذائي مش دوا</div></div><h3>كيف بينستعمل؟</h3><ul class="steps">${p.use.map((s,i)=>`<li><i>${i+1}</i><span>${s}</span></li>`).join("")}</ul><p class="note">التعليمات الكاملة جوّا العلبة. مش للحوامل والمرضعات ولا لأقل من 18 سنة. إذا عندك حالة صحية أو بتاخدي أدوية، احكينا أو اسألي دكتورك قبل.</p></section>
+<a class="btn" href="#order">بدي أطلب ${p.name.split(" ")[0]==="قهوة"?"القهوة":"هاد المنتج"}</a>${others(p.id)}<a class="btn line" href="#start">رجوع لكل المنتجات</a>`;}
+V.order=`<section class="card"><h2>كيف بتطلبي؟</h2><ul class="steps"><li><i>1</i><span>اكبسي «احكينا» تحت، ونحنا منساعدك تختاري إذا محتارة</span></li><li><i>2</i><span>ابعتي اسمك وعنوانك ورقم موبايلك وشو المنتج</span></li><li><i>3</i><span>ونحنا منشحنلك الطلب</span></li></ul><h3>الدفع</h3><p>بالدول العربية وتركيا: الدفع عند الاستلام.<br>بأوروبا: دفع مسبق بحوالة ويسترن يونيون أو باي بال.</p><p class="note">السعر بيختلف حسب البلد، ومنقلك ياه بالمحادثة.</p></section>
+<a class="btn" href="${ORDER}">احكينا عالواتساب</a><a class="btn alt" href="${IG}">احكينا عالإنستغرام</a><a class="btn line" href="#start">رجوع لكل المنتجات</a>`;
+const T={start:["ماي ليزا بكبسة","كل شي بدك تعرفيه عن منتجاتنا، بلا ما تكتبي ولا كلمة"],order:["كيف بطلب؟","تلات خطوات، ونحنا منكمّل معك"]};
+document.getElementById("views").innerHTML=Object.entries(V).map(([k,h])=>`<div class="view" id="v-${k}">${h}</div>`).join("");
+const show=()=>{const k=(location.hash||"#start").slice(1);const id=V[k]?k:"start";document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+id));const p=P.find(x=>x.id===id);const t=T[id]||[p.name,p.short];document.getElementById("ttl").textContent=t[0];document.getElementById("sub").textContent=t[1];scrollTo(0,0)};
+addEventListener("hashchange",show);show();
+}
+</script>
+</body>
+</html>
