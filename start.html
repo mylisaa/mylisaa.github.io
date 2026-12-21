@@ -51,7 +51,7 @@ footer{text-align:center;font-size:13px;color:var(--soft);margin-top:20px}
   <p class="lead" id="sub">كل شي بدك تعرفيه عن منتجاتنا، بلا ما تكتبي ولا كلمة</p>
 </header>
 <div id="views"></div>
-<footer>المنتجات مكملات غذائية وليست دواء، ولا تغني عن أكل متوازن وحركة. للبالغات (18+)، ومش للحوامل والمرضعات. إذا عندك حالة صحية أو بتاخدي أدوية، اسألي دكتورك قبل الاستعمال.<br>@my.lisaa.eu</footer>
+<footer>المنتجات مكملات غذائية وليست دواء، ولا تغني عن أكل متوازن وحركة. مش مناسبة لأقل من 18 سنة. وإذا كنتِ حامل أو مرضعة، أو عندك حالة صحية أو بتاخدي أدوية، اسألي دكتورك قبل الاستعمال.<br>@my.lisaa.eu</footer>
 </main>
 <script>
 {
@@ -69,7 +69,7 @@ const ORDER="https://wa.me/my.lisaa", IG="https://ig.me/m/my.lisaa.eu";
 const others=(id)=>`<h3>منتجات تانية</h3><nav class="others">${P.filter(p=>p.id!==id).map(p=>`<a href="#${p.id}">${pic(p.id)}${p.name}</a>`).join("")}</nav>`;
 const V={};
 const R=[["coffee","بشرب قهوة الصبح","☕"],["tea","بحب كاسة شاي","🍵"],["kapsul","بدي حبة وخلص","💊"],["detox","بحب أشرب شي بالمي","🍋"]];
-V.start=`<section class="card"><h2>مين نحنا؟</h2><p>نحنا ممثل معتمد لشركة ماي ليزا، ومنبيع منتجاتها الأصلية للعرب بأوروبا وتركيا والدول العربية. منشحن لأوروبا بـ2 لـ4 أيام عمل.</p><p>ونفس الوقت منعمل «دايتي معكن»: يوم أكل سوري جديد كل مسا عالريلز، ببلاش.</p><div class="facts"><div><b>6</b>منتجات</div><div><b>2–4</b>أيام شحن لأوروبا</div><div><b>18+</b>للبالغات</div></div></section>
+V.start=`<section class="card"><h2>مين نحنا؟</h2><p>نحنا ممثل معتمد لشركة ماي ليزا، ومنبيع منتجاتها الأصلية للعرب بأوروبا وتركيا والدول العربية. منشحن لأوروبا بـ2 لـ4 أيام عمل.</p><p>ونفس الوقت منعمل «دايتي معكن»: يوم أكل سوري جديد كل مسا عالريلز، ببلاش.</p><div class="facts"><div><b>6</b>منتجات</div><div><b>2–4</b>أيام شحن لأوروبا</div><div><b>✓</b>منتجات أصلية</div></div></section>
 <h3>شو بيناسب روتينك؟</h3><div class="grid">${R.map(([id,t,e])=>{const p=P.find(x=>x.id===id);return `<a class="prod" href="#${id}">${pic(id,p.name)}${t}<span>${p.name}</span></a>`}).join("")}</div>
 <a class="btn alt" href="#order">مش عارفة، ساعدوني أختار</a>
 <details class="card" style="margin-top:14px"><summary style="cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center">كل المنتجات (6)</summary><nav class="others">${P.map(p=>`<a href="#${p.id}">${pic(p.id)}${p.name}</a>`).join("")}</nav></details>
