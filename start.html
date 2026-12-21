@@ -65,7 +65,7 @@ const P=[
 ];
 const IMG={coffee:"coffee-v4.jpg",kapsul:"kapsul-v4.jpg",active:"active-v4.jpg",plus:"plus-v4.jpg",detox:"detox-berry-v4.jpg",tea:"tea-herbal-v4.jpg"};
 const pic=(id,alt)=>`<img src="img/${IMG[id]}" alt="${alt||""}" loading="lazy">`;
-const ORDER="contact.html", IG="https://ig.me/m/my.lisaa.eu";
+const ORDER="https://wa.me/my.lisaa", IG="https://ig.me/m/my.lisaa.eu";
 const others=(id)=>`<h3>منتجات تانية</h3><nav class="others">${P.filter(p=>p.id!==id).map(p=>`<a href="#${p.id}">${pic(p.id)}${p.name}</a>`).join("")}</nav>`;
 const V={};
 const R=[["coffee","بشرب قهوة الصبح","☕"],["tea","بحب كاسة شاي","🍵"],["kapsul","بدي حبة وخلص","💊"],["detox","بحب أشرب شي بالمي","🍋"]];
